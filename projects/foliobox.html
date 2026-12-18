@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FolioBox | Ayushi Dattagupta</title>
+  <!-- Keeps this page out of search engines, like the home page. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav wrap">
+      <a class="brand" href="../index.html"><em>Ayushi Dattagupta</em></a>
+      <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+      <ul id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../projects/index.html">All Projects</a></li>
+        <li><a href="../index.html#reports">Reports</a></li>
+        <li><a href="../index.html#papers">Papers</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <section class="page-hero">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <div class="emoji">📁</div>
+      <span class="label">Startup Project · HumanAura Systems</span>
+      <h1>FolioBox</h1>
+      <p class="lead">A web platform where engineers and technical professionals can build, share, and discover professional portfolios, without needing to code or fight a general-purpose site builder.</p>
+      <div class="facts">
+          <div><strong>Role</strong><span>Creator · HumanAura Systems</span></div>
+          <div><strong>Timeline</strong><span>Jan 2026 – Present</span></div>
+          <div><strong>Design</strong><span>Figma, design system</span></div>
+          <div><strong>Build</strong><span>Next.js, Supabase, Vercel</span></div>
+      </div>
+      <div class="tags"><span class="tag">Product Design</span><span class="tag">Design Systems</span><span class="tag">Wireframing</span><span class="tag">Usability Testing</span><span class="tag">Figma</span><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Vercel</span></div>
+    </section>
+
+    <section class="detail">
+      <h2>The Problem</h2>
+      <p>Engineers are often asked for a portfolio, but the usual options do not fit them well. General website builders are crowded and hard to shape around technical work, and hosting a site yourself takes coding. FolioBox is built only for portfolios, so it can be simple and quick to use.</p>
+    </section>
+
+    <section class="detail">
+      <h2>My Process</h2>
+      <ol class="steps">
+          <li><strong>Researched the users</strong>Talked with engineers about how they show their work today and where current tools get in the way, then chose engineers across every discipline as the audience.</li>
+          <li><strong>Wireframed the experience</strong>Sketched the main user flows as low-fidelity wireframes so I could test the structure before committing to a look.</li>
+          <li><strong>Built a design system</strong>Defined a consistent visual language, with a set color palette and reusable components such as the navigation, sign-in controls, and page banners, so every screen looks and behaves the same way.</li>
+          <li><strong>Prototyped in Figma</strong>Turned the wireframes into a high-fidelity, interactive prototype using the design system's components.</li>
+          <li><strong>Ran usability tests</strong>Tested the prototype with 6 participants, watching where they hesitated, made errors, or needed help.</li>
+          <li><strong>Iterated on the design</strong>Testing showed that entering portfolio information was the slowest, most frustrating step. I redesigned that step and cut it from about 8 minutes to about 2, a 75% reduction.</li>
+          <li><strong>Developed and deployed</strong>Built the web app in Next.js with a Supabase back end for accounts and data, and set it up to deploy on Vercel.</li>
+        </ol>
+    </section>
+
+    <section class="detail">
+      <h2>Results So Far</h2>
+      <ul>
+          <li>A tested, high-fidelity design built on a reusable design system</li>
+          <li>About 75% less time spent on the most demanding step, from roughly 8 minutes to 2</li>
+          <li>A working early build with sign-in, portfolio creation, and public profiles</li>
+        </ul>
+    </section>
+
+    <section class="detail">
+      <h2>What's Next</h2>
+      <p>I am preparing FolioBox for a public launch and will keep testing it with the engineers who use it.</p>
+    </section>
+
+    <!-- Photos: upload images to assets/projects/ with these exact names and they appear here.
+         Any image that isn't uploaded stays hidden. -->
+    <section class="detail gallery">
+      <h2>Gallery</h2>
+      <div class="shots">
+        <figure><img src="../assets/projects/foliobox-1.jpg" alt="FolioBox image 1" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+        <figure><img src="../assets/projects/foliobox-2.jpg" alt="FolioBox image 2" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="page-nav">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <a class="read-more" href="lava.html">Next: LAVA →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ayushi Dattagupta</div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Hide the Gallery section if no images were uploaded
+    window.addEventListener('load', () => {
+      const g = document.querySelector('.gallery');
+      if (g && !g.querySelector('figure')) g.remove();
+    });
+  </script>
+</body>
+</html>

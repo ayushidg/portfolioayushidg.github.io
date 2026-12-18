@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Closet App | Ayushi Dattagupta</title>
+  <!-- Keeps this page out of search engines, like the home page. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav wrap">
+      <a class="brand" href="../index.html"><em>Ayushi Dattagupta</em></a>
+      <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+      <ul id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../projects/index.html">All Projects</a></li>
+        <li><a href="../index.html#reports">Reports</a></li>
+        <li><a href="../index.html#papers">Papers</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <section class="page-hero">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <div class="emoji">👗</div>
+      <span class="label">Product Design &amp; Evaluation · Fall 2026</span>
+      <h1>Closet App</h1>
+      <p class="lead">A mobile app concept that helps people keep track of the clothes they own and decide what to wear, designed from interviews with real users and tested with a usability study.</p>
+      <div class="facts">
+          <div><strong>Role</strong><span>UX Researcher &amp; Designer</span></div>
+          <div><strong>Course</strong><span>HSE 429: Product Design and Evaluation</span></div>
+          <div><strong>Timeline</strong><span>Fall 2026</span></div>
+          <div><strong>Methods</strong><span>Interviews, Figma prototyping, moderated usability testing</span></div>
+      </div>
+      <div class="tags"><span class="tag">User Research</span><span class="tag">Interviews</span><span class="tag">Figma</span><span class="tag">Prototyping</span><span class="tag">Usability Testing</span><span class="tag">Think-Aloud</span><span class="tag">Mobile UX</span></div>
+    </section>
+
+    <section class="detail">
+      <h2>The Problem</h2>
+      <p>Many people own more clothes than they can keep track of, so they forget what they have and wear the same few outfits. Closet apps like Stylebook already exist, so I looked for a need they leave unmet.</p>
+    </section>
+
+    <section class="detail">
+      <h2>My Process</h2>
+      <ol class="steps">
+          <li><strong>Interviewed 5 users</strong>Asked how they organize their clothes, how they choose what to wear, and where that goes wrong.</li>
+          <li><strong>Compared existing apps</strong>Reviewed Stylebook against what users told me to find the gap a new feature could fill.</li>
+          <li><strong>Designed the core workflows</strong>Built the app around three user stories: adding a new item with a photo, keywords, and where it is stored; putting together an outfit; and checking the closet for something you might already own.</li>
+          <li><strong>Prototyped in Figma</strong>Built a high-fidelity, interactive prototype of those three workflows.</li>
+          <li><strong>Ran a moderated usability test</strong>Recruited and screened 3 participants for in-person sessions with informed consent, a pre-test questionnaire, three timed scenario tasks with think-aloud, and a post-test questionnaire. I measured task success, time on task, errors, and facilitator assists, and rated each problem's criticality by severity and frequency.</li>
+        </ol>
+    </section>
+
+    <section class="detail">
+      <h2>What I Found</h2>
+      <ul>
+          <li><strong>All 3 participants completed all 3 tasks.</strong> Adding an item was the clear success: no assists, and participants rated it 5 out of 5 for ease.</li>
+          <li><strong>Major issue (criticality 5):</strong> on the outfit screen, all 3 participants tapped a plus-sign card that looked like a button but was not, which caused errors and the test's only 2 assists.</li>
+          <li><strong>Minor issue (criticality 3):</strong> a "Submit" button on the browsing screen left participants unsure whether they had to save something before leaving.</li>
+        </ul>
+        <p><strong>Recommendations:</strong> make the element that looks tappable the one that is tappable by merging the two outfit cards, replace "Submit" with a clear back or home control, and add shortcuts between features, as one participant suggested.</p>
+        <p><a href="../assets/closet-app-usability-report.pdf" target="_blank" rel="noopener">Read the full usability report (PDF) →</a></p>
+    </section>
+
+    <!-- Photos: upload images to assets/projects/ with these exact names and they appear here.
+         Any image that isn't uploaded stays hidden. -->
+    <section class="detail gallery">
+      <h2>Gallery</h2>
+      <div class="shots">
+        <figure><img src="../assets/projects/closet-app-1.jpg" alt="Closet App image 1" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+        <figure><img src="../assets/projects/closet-app-2.jpg" alt="Closet App image 2" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="page-nav">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <a class="read-more" href="foliobox.html">Next: FolioBox →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ayushi Dattagupta</div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Hide the Gallery section if no images were uploaded
+    window.addEventListener('load', () => {
+      const g = document.querySelector('.gallery');
+      if (g && !g.querySelector('figure')) g.remove();
+    });
+  </script>
+</body>
+</html>

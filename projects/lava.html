@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAVA | Ayushi Dattagupta</title>
+  <!-- Keeps this page out of search engines, like the home page. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav wrap">
+      <a class="brand" href="../index.html"><em>Ayushi Dattagupta</em></a>
+      <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+      <ul id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../projects/index.html">All Projects</a></li>
+        <li><a href="../index.html#reports">Reports</a></li>
+        <li><a href="../index.html#papers">Papers</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <section class="page-hero">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <div class="emoji">🌋</div>
+      <span class="label">Personal Project · In Progress</span>
+      <h1>LAVA</h1>
+      <p class="lead">A personal AI assistant device that I am designing and building from the ground up, with the hardware, software, and the person using it planned together.</p>
+      <div class="facts">
+          <div><strong>Role</strong><span>Designer &amp; Builder</span></div>
+          <div><strong>Timeline</strong><span>2026 – Present</span></div>
+          <div><strong>Software</strong><span>Python</span></div>
+          <div><strong>Hardware</strong><span>Arduino, 3D printing</span></div>
+      </div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Arduino</span><span class="tag">3D Printing</span><span class="tag">Human-AI Teaming</span><span class="tag">Hardware Integration</span></div>
+    </section>
+
+    <section class="detail">
+      <h2>The Idea</h2>
+      <p>Most AI tools decide how they help you. LAVA lets the person stay in control: they choose what they are working on and how the assistant should contribute, whether that is giving an answer, checking their work, or teaching as they go. It also runs privately, so personal data stays on the device.</p>
+    </section>
+
+    <section class="detail">
+      <h2>What I Built</h2>
+      <ol class="steps">
+          <li><strong>Hardware</strong>Assembled the device with a touchscreen and designed and 3D printed its enclosure. A small second display, programmed with Arduino, acts as the device's "face."</li>
+          <li><strong>Interface</strong>Designed a simple home screen with tiles for the assistant, goals, projects, and other everyday tools.</li>
+          <li><strong>Software</strong>Wrote the assistant and its supporting services in Python.</li>
+        </ol>
+    </section>
+
+    <section class="detail">
+      <h2>Where It Stands</h2>
+      <p>I am rebuilding LAVA step by step and documenting each decision, so I understand every part of the system.</p>
+    </section>
+
+    <!-- Photos: upload images to assets/projects/ with these exact names and they appear here.
+         Any image that isn't uploaded stays hidden. -->
+    <section class="detail gallery">
+      <h2>Gallery</h2>
+      <div class="shots">
+        <figure><img src="../assets/projects/lava-1.jpg" alt="LAVA image 1" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+        <figure><img src="../assets/projects/lava-2.jpg" alt="LAVA image 2" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="page-nav">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <a class="read-more" href="thesis.html">Next: AI Guardrails That Preserve Cognitive Skills →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ayushi Dattagupta</div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Hide the Gallery section if no images were uploaded
+    window.addEventListener('load', () => {
+      const g = document.querySelector('.gallery');
+      if (g && !g.querySelector('figure')) g.remove();
+    });
+  </script>
+</body>
+</html>

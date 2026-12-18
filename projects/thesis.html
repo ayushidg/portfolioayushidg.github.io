@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Guardrails That Preserve Cognitive Skills | Ayushi Dattagupta</title>
+  <!-- Keeps this page out of search engines, like the home page. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav wrap">
+      <a class="brand" href="../index.html"><em>Ayushi Dattagupta</em></a>
+      <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+      <ul id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../projects/index.html">All Projects</a></li>
+        <li><a href="../index.html#reports">Reports</a></li>
+        <li><a href="../index.html#papers">Papers</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+
+    <section class="page-hero">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <div class="emoji">🧠</div>
+      <span class="label">CARE Lab · Arizona State University</span>
+      <h1>AI Guardrails That Preserve Cognitive Skills</h1>
+      <p class="lead">My master's thesis asks how an AI learning assistant can support a teacher's instruction while keeping students engaged in the thinking, instead of handing them the answers.</p>
+      <div class="facts">
+          <div><strong>Role</strong><span>Student Researcher (M.S. thesis)</span></div>
+          <div><strong>Advisor</strong><span>Dr. Qiaoning (Carol) Zhang</span></div>
+          <div><strong>Timeline</strong><span>Nov 2026 – Dec 2027</span></div>
+          <div><strong>Methods</strong><span>Experimental design, surveys, behavioral logging</span></div>
+      </div>
+      <div class="tags"><span class="tag">Human-AI Interaction</span><span class="tag">Learning Technologies</span><span class="tag">Study Design</span><span class="tag">Survey Design</span><span class="tag">jsPsych</span></div>
+    </section>
+
+    <section class="detail">
+      <h2>The Problem</h2>
+      <p>Students are handing more of their work to AI tools. That saves time, but it can also mean they practice the skills a course is meant to build less often. I want to know which design choices in an AI assistant help students learn the material rather than skip past it.</p>
+    </section>
+
+    <section class="detail">
+      <h2>My Process</h2>
+      <ol class="steps">
+          <li><strong>Defined the users</strong>Narrowed the study population to engineering, computer science, and Human Systems Engineering students, specific enough that the results clearly apply to them.</li>
+          <li><strong>Reviewed the research</strong>Searched human factors, attention, and learning research for theories and frameworks that support each design feature.</li>
+          <li><strong>Narrowed the design features</strong>Started with two features (guiding questions and explained reasoning). After reviewing the literature with my advisor, the study now focuses on using sound to guide students' attention to key information.</li>
+          <li><strong>Designed the study</strong>About 200 students, recruited in cycles of 20, will complete a pre-survey, a field exam with the AI assistant, and a post-survey that combines validated scales with custom questions. Sessions are logged in jsPsych, and the assistants run on locally hosted language models.</li>
+        </ol>
+    </section>
+
+    <section class="detail">
+      <h2>Where It Stands</h2>
+      <p>I am building the study's theoretical framework and preparing the first survey. The goal is to run the study during my master's and publish the results by December 2027.</p>
+    </section>
+
+    <!-- Photos: upload images to assets/projects/ with these exact names and they appear here.
+         Any image that isn't uploaded stays hidden. -->
+    <section class="detail gallery">
+      <h2>Gallery</h2>
+      <div class="shots">
+        <figure><img src="../assets/projects/thesis-1.jpg" alt="AI Guardrails That Preserve Cognitive Skills image 1" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+        <figure><img src="../assets/projects/thesis-2.jpg" alt="AI Guardrails That Preserve Cognitive Skills image 2" onerror="this.closest('figure').remove()" /><figcaption>Add a caption</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="page-nav">
+      <a class="back-btn" href="index.html">← Back to all projects</a>
+      <a class="read-more" href="closet-app.html">Next: Closet App →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ayushi Dattagupta</div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Hide the Gallery section if no images were uploaded
+    window.addEventListener('load', () => {
+      const g = document.querySelector('.gallery');
+      if (g && !g.querySelector('figure')) g.remove();
+    });
+  </script>
+</body>
+</html>
